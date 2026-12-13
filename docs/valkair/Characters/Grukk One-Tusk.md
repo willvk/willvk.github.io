@@ -18,3 +18,9 @@ At the oasis beyond the cells, when the company ran for the falls, Grukk stayed 
 > "You will not fall today, old man. This is not your fight. He is mine."
 
 Grukk went over the falls with the rest of the company.
+
+## Murgrog
+
+He did not stay long at the lake below. He left for [[Murgrog]], to rally the Orks and make them ready for revenge on [[The Guild]], and he is waiting for the company there. Not far from the lake they found the directions he had left them, carved into a tree.
+
+> "MURGROG SOUTH. TWO TEN-DAY FOR SOFT NORSE. GRUKK RIDE RIVER. DO IN ONE."

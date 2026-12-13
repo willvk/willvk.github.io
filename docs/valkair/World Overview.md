@@ -49,16 +49,18 @@ Valkair is a world of **darkness and horror**. **Monsters unknown to the world**
 - [[Gunnar]]
 - [[Riven]]
 - [[Hanzt]]
-- Aran, a Guild soldier who defected with Yennen
+- [[Aran]]
 
 ### Major Characters
 - [[Balder]]
 - [[Caerdan]]
+- [[Erik the Red]]
 - [[Grukk One-Tusk]]
 - [[Hannah]]
 - [[Harald]]
 - [[Ivar]]
 - [[Orgrim]]
+- [[Reginn]]
 - [[Tarod]]
 - [[Yennen]]
 - [[Veylith Lorarion]]

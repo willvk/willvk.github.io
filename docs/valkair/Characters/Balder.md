@@ -18,3 +18,13 @@ After that night Balder left the party to steward the Norse for a boy-jarl. He w
 ## Under the Mountain
 
 At the resting place, with the company's gear back in its hands and Orgrim ready to leave without Yennen, Balder did not get up. *"He had no reason to bring us here. Less reason to give it all back. He's earned some time."* Harald agreed with him, and Yennen came. When the company ran for the falls at the oasis beyond, Balder went over with the rest of them.
+
+## Cattegut
+
+He went with [[Harald]] and the company to [[Cattegut]] to rally the Norse. At [[Erik the Red]]'s feast he kept behind the crowd and tried not to be seen, until somebody said his name.
+
+> "Balder! I remember you. Swung like a woman. I broke you on the road and threw what was left back to Yorvik."
+
+Erik had more to say, about Ygritte, and said it to the whole hall. Balder made no remark.
+
+When Harald stood up to claim his name in front of that same hall, Balder stood behind him.
