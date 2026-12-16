@@ -54,3 +54,54 @@
 [dir] .md-typeset blockquote {
   border-color: var(--md-accent-fg-color);
 }
+
+/* Lore art. Images are styled by the folder they live in, so pages need no extra markup.
+   imgs/portraits/: a framed portrait floated beside the text.
+   imgs/places/: transparent map art, floated, no frame.
+   imgs/scenes/: full-width scene art. */
+.md-typeset img[src*="imgs/portraits/"] {
+  float: right;
+  clear: right;
+  width: 14rem;
+  margin: 0.2em 0 1em 1.5em;
+  border-radius: 0.3rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.35);
+  position: relative;
+}
+
+.md-typeset img[src*="imgs/places/"] {
+  float: right;
+  clear: right;
+  width: 12rem;
+  margin: 0 0 1em 1.5em;
+}
+
+.md-typeset img[src*="imgs/scenes/"] {
+  display: block;
+  width: 100%;
+  margin: 1.2em 0;
+  border-radius: 0.3rem;
+  box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.35);
+}
+
+/* On a phone, stop floating and centre the image above the text. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset img[src*="imgs/portraits/"],
+  .md-typeset img[src*="imgs/places/"] {
+    float: none;
+    display: block;
+    margin: 0.5em auto 1.2em;
+  }
+  .md-typeset img[src*="imgs/portraits/"] {
+    width: 70%;
+    max-width: 18rem;
+  }
+}
+
+/* Beside a floated image, the hidden permalink mark on a heading used to wrap onto its own line
+   and leave a gap. Taking it out of the line flow keeps the heading on one line. */
+.md-typeset h2 .headerlink,
+.md-typeset h3 .headerlink {
+  position: absolute;
+}
