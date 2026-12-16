@@ -1,6 +1,8 @@
 # Hannah
 *aka Hannah Half-Elven, Hannah the Forsaken. Daughter of [[Heimdall]] and Queen [[Aduni]] Thrandurassil. Servant of the demon lord [[Osgilliath]]. Central antagonist of Act 1.*
 
+![Hannah Half-Elven](../imgs/portraits/hannah-half-elven.webp)
+
 ## The Queen's Shame
 
 [[Dres Elas]] was the bastion of the high elves, proud and superior to every other city, and the house of [[Thrandurassil]] had long ruled it and the known world with it. The young queen Aduni had taken an even younger husband of [[Netherese]] descent, a boy not yet of an age to stand behind her in the marriage.
@@ -36,6 +38,8 @@ In the end the elves imprisoned her. Her name was struck from the Thrandurassil 
 Five hundred years after the cross, the party broke the ruby keystone that held the prison shut, in session 1.2.0. They did not know who they had freed.
 
 ## The Rebirth
+
+![Hannah the Forsaken](../imgs/portraits/hannah-the-forsaken.webp)
 
 She was the force behind [[The Chosen]]. [[The Speaker]] spent his last days preparing her return, and when the eighth rune was seated in the door beneath Upper Hammerfall, the ritual finished itself. What rose in the sanctum was Hannah the Forsaken, wearing Ygritte's face.
 

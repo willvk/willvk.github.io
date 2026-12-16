@@ -8,6 +8,8 @@ In the cells the Guild asked for one thing: that the city be given up. Harald ha
 
 ## Under the Mountain
 
+![A Guild soldier](../imgs/portraits/guild-soldier.webp)
+
 Yennen did not stay the Guild's man. He came to the resting place under the mountain with Aran, a Guild soldier who had defected with him, and with two who had not, and Aran killed them. *"Our defection will only go unnoticed briefly. He is old and cunning."*
 
 At the oasis beyond, Guild soldiers rang a golden gong and held Yennen at blade-point. *"He is coming! You are all doomed!"* Otters and warriors in heavy armour fought for the Guild there, and three golden golems came out of the passages and walked into the river. The one they meant came through the southern wall and killed Yennen, his nephew. [[Tarod]] watched the Orks hold their ground and called it fleeing.

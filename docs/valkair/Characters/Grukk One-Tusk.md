@@ -1,6 +1,8 @@
 # Grukk One-Tusk
 *Ork elite. [[Orgrim]]'s man.*
 
+![Grukk One-Tusk](../imgs/portraits/grukk-one-tusk.webp)
+
 One tusk is snapped halfway down. The eyes above it are sharp with years of judgment.
 
 The party met him in the catacombs, standing bloodied in the middle of a massacre on sealed ground. Torchlight came down the tunnel with boots in disciplined rhythm: six Orks in forged plate marked with clan glyphs, Grukk at their head, the silent [[The Chosen|Chosen]] at their side. He wanted answers before he dragged anyone up in chains. He got them straight. He looked at Riven's wound and at the dead, and decided the party had crawled through the same hell those elves died in. He pointed them to the stair and told them not to come back down, with a sour glance at the robed escort he was stuck sharing the tombs with.

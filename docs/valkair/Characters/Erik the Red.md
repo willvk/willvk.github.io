@@ -1,6 +1,8 @@
 # Erik the Red
 *Jarl of [[Cattegut]]. Once [[Ivar]]'s favourite. Killed in his own hall.*
 
+![Erik the Red](../imgs/portraits/erik-the-red.webp)
+
 [[Harald]] was afraid of him as a child. A brutal man, he told the company on the road, and a cruel one, with a way of smiling. He did not think Erik would be pleased to see them.
 
 Erik feasted them in his longhouse, with drinking games after.

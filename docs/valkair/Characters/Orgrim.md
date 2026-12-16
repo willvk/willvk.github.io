@@ -1,6 +1,8 @@
 # Orgrim
 *Orgrim Doomhammer. Chieftain of all the Orks. Once Pact representative.*
 
+![Orgrim Doomhammer](../imgs/portraits/orgrim.webp)
+
 Orgrim leads the united Ork tribes and spoke for them on [[The Pact]]. He allied with [[Ivar]] to form the Great Heathen Army and helped take [[Hammerfall]] from the elves. In the council chamber he sat vast and still in his prime, with the skull-faced doomhammer across his knees.
 
 He was one of the strongest faces of Ork power in the city, responsible for guards, city defense, and keeping the Pact from turning on itself. When it turned anyway, he stood with the party against [[The Speaker]] and held the chamber until dawn.

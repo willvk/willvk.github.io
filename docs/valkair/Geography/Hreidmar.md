@@ -12,4 +12,6 @@ A secret way through the tunnels led to a place where three passages meet. A sma
 
 The passage climbs over wet rock to a vast cave. At its far end the rock opens to the sky, and a river pours over the edge into a wall of white mist. Daylight falls on an island ringed by narrow black channels: palm trees, ferns, moss and grass, a clear spring under an overhang of rock. A great golden gong hangs at its heart. When the Guild rang it, the sound went into every tunnel in the mountain and did not fade.
 
+![Over the falls](../imgs/scenes/over-the-falls.webp)
+
 The company left Hreidmar over the falls.

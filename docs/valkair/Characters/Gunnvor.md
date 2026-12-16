@@ -1,6 +1,8 @@
 # Gunnvor
 *[[Erik the Red]]'s second wife. She came back to [[Cattegut]] out of the swamp.*
 
+![Gunnvor](../imgs/portraits/gunnvor.webp)
+
 She gave Erik two sons, Ketil and Hrolf. Then he sent her into the Swamps of the Seidhr. The Norns had told him to, if their prophecy was to come true.
 
 > "Two sons I gave you. Then you walked me to the water."
@@ -8,6 +10,8 @@ She gave Erik two sons, Ketil and Hrolf. Then he sent her into the Swamps of the
 ## The Night She Came Back
 
 It rained all night after the feast. A fog came up off the river so thick it smothered the town, and the river broke its banks. Gunnvor came out of the fog to the door of Erik's hall. Grey skin. Reeds plaited through her wet hair like a bride's. The huscarl on the door never got his shout out.
+
+![Thjodhild](../imgs/portraits/thjodhild.webp)
 
 Where her water touched the benches, reeds came up through the floor and held every ankle in the hall. Three girls came in behind her with black bone knives in their belts, every one of them with Erik's red hair. Behind them walked Thjodhild, Erik's first wife, dead, in a white gown red from the stomach to the hem.
 

@@ -1,6 +1,8 @@
 # Yennen
 *aka Trader Yennen. Once [[The Guild]]'s man in Hammerfall.*
 
+![Yennen](../imgs/portraits/yennen.webp)
+
 Yennen was a fat, amiable dwarf from the outer lands. He sat on [[The Pact]] for the Guild and kept the city's trade, money, and practical upkeep moving. He was friendly on the surface and very difficult to ignore when money was involved.
 
 He stood with the party against [[The Speaker]]. Then, with [[Hannah]] newly dead, he stepped forward sweating, with Guild soldiers behind him and no scroll in his hand, and told the survivors that Hammerfall passed into Guild administration that night. The party was to be taken alive, all of them. He would not say whose instruction that was. *"Nobody do anything... expensive."* A Guild coin slipped from his pocket in the sanctum. It spun on the stone for a moment and was still.
@@ -12,3 +14,5 @@ It was. Every piece of it, in the barrels, down to the last bent nail. Yennen ca
 The Guild caught him at the oasis beyond, beneath the gong, with a blade at his throat. [[Orgrim]] freed him. From then on Yennen held the company up: a ward over every one of them at once, healing hands on whoever was going down, while the golems came out of the water.
 
 He was the nephew of the one the Guild said was coming. The voice told them so before it came through the wall. Yennen spent his last moments shepherding the company toward the falls and pleading with the Orks to run, and he was halfway into an otter again when the jaws took him. His magic snapped.
+
+![The wall breaks](../imgs/scenes/the-wall-breaks.webp)

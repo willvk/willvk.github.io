@@ -3,6 +3,8 @@
 _Guardian of the End, Keeper of the Silent Vigil_
 #### **God of Vigilance, Duty, and the Last Watch**
 
+![Heimdall](../../imgs/portraits/heimdall.webp)
+
 Alignment: **Lawful Neutral**  
 Favored Weapon: **Glaive**  
 Domains: **Duty, Protection, Perception, Fate**  

@@ -1,3 +1,5 @@
+![Cattegut](../imgs/places/cattegut.webp)
+
 A Norse rivertown, larger than its neighbour [[Yorvik]], and the seat of [[Ivar|Jarl Ivar]]. From here Ivar united the Norse tribes north of [[Hammerfall]] into a single host. [[Balder]] joined Cattegut on its raids against the towns to the east, and came home from them with [[Ygritte]], until Ivar took her.
 
 Since Ivar's death the [[Norse]] are divided. Cattegut was said to be one of only two rivertowns that would still answer [[Harald]]'s call. Then Harald came to it with the company, and found [[Erik the Red]] ruling as Jarl. Erik feasted them in his longhouse and called Harald "boy".
