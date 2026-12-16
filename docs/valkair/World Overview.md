@@ -56,6 +56,7 @@ Valkair is a world of **darkness and horror**. **Monsters unknown to the world**
 - [[Caerdan]]
 - [[Erik the Red]]
 - [[Grukk One-Tusk]]
+- [[Gunnvor]]
 - [[Hannah]]
 - [[Harald]]
 - [[Ivar]]

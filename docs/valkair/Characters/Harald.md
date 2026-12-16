@@ -20,3 +20,5 @@ He hit the lake unconscious, and the dwarf [[Reginn]] hauled him into his boat. 
 In Erik's hall somebody raised a toast to him, and Erik told him that a name is a thing a man earns. *"Sit on the step. You never drank Ivar's cup. Who would pour it for you?"*
 
 The company worked on him until he stood up. In front of Erik, the ring-men and the whole hall, he announced that he would claim his name. Balder stood behind him, and the crowd took it well.
+
+That night the river came into Cattegut, and Erik's second wife, [[Gunnvor]], came with it. Erik died at his own high table. Harald and Balder were in the hall for the fight that followed.

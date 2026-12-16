@@ -12,6 +12,8 @@ High Elven Ancestral City of [[Dres Elas]] recently captured by a bunch of heath
 ### Swamps of the Seidhr
 Most people avoid the swamps as they are a miserly place of mudflats where only those with nothing left to lose dare to tread. Myth speaks of this area being home to numerous tribes of Seidhr, witches of powerful magic who will happily reveal secrets of the threads of fate moments before they sever them and devour you and yours.
 
+The Norns are there. [[Erik the Red]] went to them for sons.
+
 ### [[Caerdan]]'s Embrace
 A giant marbled statue with longsword in one hand and the other outstretched, models the great elf king Caerdan. Is it a welcome to this region or a warning?
 

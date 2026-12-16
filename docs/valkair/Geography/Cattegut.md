@@ -2,9 +2,15 @@ A Norse rivertown, larger than its neighbour [[Yorvik]], and the seat of [[Ivar|
 
 Since Ivar's death the [[Norse]] are divided. Cattegut was said to be one of only two rivertowns that would still answer [[Harald]]'s call. Then Harald came to it with the company, and found [[Erik the Red]] ruling as Jarl. Erik feasted them in his longhouse and called Harald "boy".
 
+## The Night the River Came
+
+The night after the feast it rained until the river broke its banks. A fog came off the water so thick it smothered the town, and the river climbed all the way to the Jarl's hall on the highest ground in Cattegut. Wherever it got in, reeds came up through the floor.
+
+[[Gunnvor]], Erik's second wife, came with it. Erik died at his own high table. When the year ended, the company was still fighting in his flooded hall.
+
 ## The Ring-Men
 
-Twelve ring-men hold the Jarl's lands.
+Twelve ring-men held the Jarl's lands.
 
 - **Thorvald the Old:** The eastern grain lands. Ivar's oldest captain, who raided east with Ivar and [[Balder]]. White beard, one good arm.
 - **Ingjald Hall-Burner:** A rival's lands, which he took by burning the man's hall. Erik's creature.
