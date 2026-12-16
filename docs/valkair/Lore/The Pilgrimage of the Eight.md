@@ -2,10 +2,12 @@
 
 *An old elven rite through eight temples buried beneath the Shallows.*
 
-[[Veylith Lorarion]] named it at the council: eight shrines that once bound an ancient evil with the power of the gods themselves, and a vast sealed door beneath Hammerfall with eight runes for its lock. [[Grukk One-Tusk]] brought the first two, found while he was securing the catacombs and still faintly glowing. The rest had to be taken one temple at a time, and after the Speaker's death there were five nights to do it in.
+[[Veylith Lorarion]] named it at the council: eight shrines that once bound an ancient evil with the power of the gods themselves, and a vast sealed door beneath Hammerfall with eight runes for its lock. The company had already been through the first two temples, Loki's and Heimdall's, long before anyone named the rite. Their runes came later, from [[Grukk One-Tusk]], found while he was securing the catacombs and still faintly glowing. The rest had to be taken one temple at a time, and after the Speaker's death there were five nights to do it in.
 
 ## The Temples
 
+- **[[Loki]]:** a hall so vast and dark that the torches guttered against a void of a ceiling, giant vases and a circular altar still wet and red. [[Brelka]] ran out her last days here, and the company put her down on its stone. In the chest behind the altar, under a mural of Loki's gluttonous feast, lay [[Loki's Kiss]]. Gunnar put it on and has not been able to take it off.
+- **[[Heimdall]]:** up a spiral stair from Loki's, a chamber of stone doors marked with eyes, with slaughtered elves heaped in the dark and a great column leaking thin shafts of light. Past a spider behind one of the doors stood Heimdall's chest: Heimdall's Lens, a Blessed Lightstone and the Sentinel Horn. [[Grukk One-Tusk]] found the company there and sent them up the stair to the Eastern Shallows.
 - **[[Frigg]]:** family and fate. A mystral orb opened the temple's glorious past, and in its present the Weaver, the spider the elves had loved and then abandoned, guarded the third rune.
 - **[[Njord]]:** drowned and stagnant, and it rewarded reverence over force. The fourth rune, and Njord's blessing with it.
 - **[[Tyr]]:** the Hall of Measured Wrongs, the Twin Scales and the chained wolf of Tyr's Judgment. Tyr weighed the giving: Brawn gave his hand and Riven gave Etta's bow. The fifth rune.
